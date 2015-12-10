@@ -4,10 +4,10 @@ An app for creating and distributing surveys.
 
 To collect information at conferences/events quickly and efficiently, and be able to receive “in the moment” feedback from participants.
 
-*Fluid Survey Creation:*
+*Survey Creation:*
 
 // image
 
-*Simple and Frictionless Collection of Responses:*
+*Frictionless Collection of Responses:*
 
 // image
