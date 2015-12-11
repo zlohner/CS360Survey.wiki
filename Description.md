@@ -6,19 +6,24 @@ To collect information at conferences/events quickly and efficiently, and be abl
 
 *Register and log in to create surveys*
 
-![](http://s1.postimg.org/4mkxz3x73/Login.png)
 ![](http://s1.postimg.org/i7bpy8czz/Register.png)
+![](http://s1.postimg.org/4mkxz3x73/Login.png)
 
 *Survey Creation:*
 
-create text, number, and yes/no questions
+Create text, number, and yes/no questions
 ![](http://s1.postimg.org/rpbgy9yof/Create_Text.png)
 ![](http://s1.postimg.org/lcwbofvm7/Number_Range.png)
 ![](http://s1.postimg.org/kgzu8zlxr/Yes_No.png)
 
-*Frictionless Collection of Responses:*
-
-![](http://s1.postimg.org/607zgo72n/Survey_ID.png)
-![](http://s1.postimg.org/ec8bvntu7/Survey_Linked.png)
+Easily manage surveys and see results
 ![](http://s1.postimg.org/5wire5qz3/Survey_List.png)
 ![](http://s1.postimg.org/ve15xr8pb/Survey_Results.png)
+
+*Frictionless Collection of Responses:*
+
+Participants can find a survey by ID
+![](http://s1.postimg.org/607zgo72n/Survey_ID.png)
+
+Or, more simply, just by a link
+![](http://s1.postimg.org/ec8bvntu7/Survey_Linked.png)
