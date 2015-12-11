@@ -19,6 +19,8 @@ To collect information at conferences/events quickly and efficiently, and be abl
 ![](http://s1.postimg.org/lcwbofvm7/Number_Range.png)
 ![](http://s1.postimg.org/kgzu8zlxr/Yes_No.png)
 
+*Edit the title or a question by clicking on it*
+
 *Easily manage surveys and see results*
 
 ![](http://s1.postimg.org/5wire5qz3/Survey_List.png)
