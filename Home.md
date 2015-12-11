@@ -29,6 +29,7 @@ To collect information at conferences/events quickly and efficiently, and be abl
 ### Frictionless Collection of Responses:
 
 *Participants can access a survey using a link found on the survey results page*
+*Users can distribute this link via email or message to participants to receive feedback* 
 
 ![](http://s1.postimg.org/ec8bvntu7/Survey_Linked.png)
 
