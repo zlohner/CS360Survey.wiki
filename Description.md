@@ -6,7 +6,7 @@ To collect information at conferences/events quickly and efficiently, and be abl
 
 *Survey Creation:*
 
-![http://imgur.com/iAiBE3U](http://imgur.com/iAiBE3U)
+![](http://imgur.com/iAiBE3U)
 
 *Frictionless Collection of Responses:*
 
