@@ -28,10 +28,13 @@ To collect information at conferences/events quickly and efficiently, and be abl
 
 ### Frictionless Collection of Responses:
 
-*Participants can find a survey by ID*
+*Participants can access a survey using a link found on the survey results page*
+
+![](http://s1.postimg.org/ec8bvntu7/Survey_Linked.png)
+
+*Responding is easy, just fill in your answers and hit submit or enter!*
+
+*Surveys can also be found by ID*
 
 ![](http://s1.postimg.org/607zgo72n/Survey_ID.png)
 
-*Or, more simply, just by a link found on the survey results page*
-
-![](http://s1.postimg.org/ec8bvntu7/Survey_Linked.png)
