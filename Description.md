@@ -6,7 +6,7 @@ To collect information at conferences/events quickly and efficiently, and be abl
 
 *Survey Creation:*
 
-https://www.dropbox.com/s/mfjx6p3fb4c9f6k/Create_Text.png?dl=0
+![](http://imgur.com/iAiBE3U)
 
 
 *Frictionless Collection of Responses:*
